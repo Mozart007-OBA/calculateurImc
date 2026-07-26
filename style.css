@@ -1,0 +1,133 @@
+:root {
+  --vert: #10b981;
+  --rouge: #ef4444;
+  --orange: #f97316;
+  --bleu: #3b82f6;
+  --texte: #1f2937;
+  --texte-clair: #6b7280;
+  --fond: #f9fafb;
+  --carte: #ffffff;
+  --rayon: 12px;
+  --espace: 1rem;
+}
+* { box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+  padding: var(--espace);
+}
+
+.entete {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.sous-titre {
+  color: var(--texte-clair);
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+.carte {
+  background: var(--carte);
+  border-radius: var(--rayon);
+  padding: 1.5rem;
+  max-width: 640px;
+  margin: 0 auto;
+  box-shadow: 0 1px 3px rgba(0,0,0,.1);
+}
+
+h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--texte);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+thead >tr>th {
+    background: var(--bleu);
+    color: var(--texte);
+    font-weight: 700;
+    color:var(--fond);
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--bordure);
+}
+
+thead th {
+  background: var(--fond);
+  font-weight: 600;
+  color: var(--texte);
+}
+
+tbody tr:nth-child(even) {
+  background: #f3f4f6;
+}
+
+/* Classes de couleur pour les catégories */
+.maigreur {
+  color: var(--bleu);
+  font-weight: 600;
+}
+
+.normal {
+  color: var(--vert);
+  font-weight: 600;
+}
+
+.surpoids {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.obesite {
+  color: var(--rouge);
+  font-weight: 600;
+}
+
+.resultat {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  background: var(--fond);
+  border-left: 4px solid currentColor;
+}
+
+.pied {
+  text-align: center;
+  margin-top: 2.5rem;
+  color: var(--texte-clair);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+    body { padding: 2rem; 
+}
+
+    h1 {
+    font-size: 2rem;
+  }
+}
